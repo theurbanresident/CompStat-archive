@@ -3,6 +3,10 @@
 Generated from `catalog/events.ndjson`. Source revisions and extraction status
 are recorded separately so researchers can identify the exact evidence used.
 
+## 2026-12-08
+
+- Added `weekly-2026-12-06-r1`; SHA-256 `968112dcd1d4aae1c5723cfc17a2df85426244bf8f0b1311b1170b40bbc66d8b`; validation `validated_with_warnings`; 1 warning(s).
+
 ## 2026-12-03
 
 - Added `weekly-2026-11-29-r1`; SHA-256 `e389caca68820607166f1f06391ed8c31f85158c7036f7be94aa3c171c80705c`; validation `validated_with_warnings`; 1 warning(s).
